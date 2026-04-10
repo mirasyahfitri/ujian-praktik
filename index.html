@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kesehatan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Kesehatan</h1>
+    <p>Layanan Kesehatan Modern</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#layanan">Layanan</a>
+    <a href="#form">Registrasi</a>
+</nav>
+
+<section id="layanan">
+    <h2>Layanan Kami</h2>
+    <div class="box">
+        <div class="item">Cek Kesehatan</div>
+        <div class="item">Dokter Online</div>
+        <div class="item">Apotek</div>
+    </div>
+</section>
+
+<section id="form">
+    <h2>Form Registrasi</h2>
+    <form id="formData">
+
+        <input type="text" id="nama" placeholder="Nama">
+        <small></small>
+
+        <input type="email" id="email" placeholder="Email">
+        <small></small>
+
+        <input type="password" id="password" placeholder="Password">
+        <small></small>
+
+        <input type="number" id="umur" placeholder="Umur">
+        <small></small>
+
+        <select id="gender">
+            <option value="">Pilih Gender</option>
+            <option>Laki-laki</option>
+            <option>Perempuan</option>
+        </select>
+        <small></small>
+
+        <button type="submit">Daftar</button>
+    </form>
+</section>
+
+<section>
+    <h2>Tambah Layanan</h2>
+    <input type="text" id="input">
+    <button onclick="tambah()">Tambah</button>
+    <ul id="list"></ul>
+</section>
+
+<footer>
+    <p>© 2026</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
